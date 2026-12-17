@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Maquette non officielle de test pour la section CFE-CGC Fnac Darty.">
+<meta name="robots" content="noindex">
+<title>CFE-CGC Fnac Darty · Maquette</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body id="accueil">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="header">
+ <div class="wrap head">
+  <a class="brand" href="#accueil" aria-label="CFE-CGC Fnac Darty, accueil"><img src="assets/logo-section-fnac.jpg" width="1254" height="1254" alt="Logo CFE-CGC Fnac"><span>FNAC<br><strong>DARTY</strong></span></a>
+  <button class="round menu-button" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu"><img src="assets/menu-2.svg" alt=""></button>
+  <nav id="navigation" aria-label="Navigation principale">
+   <a href="#accueil" aria-current="page">Accueil</a><a href="#syndicat">Syndicat</a><a href="#actualites">Actualités</a><a href="#droits">Vos droits</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="head-actions"><button type="button" class="round" data-dialog="Infos du test" aria-label="Informations sur la maquette"><img src="assets/settings.svg" alt=""></button><a class="round" href="#contact" aria-label="Aller à la rubrique contact"><img src="assets/pin.svg" alt=""></a><button type="button" class="pill" data-dialog="J’adhère">J’adhère</button></div>
+ </div>
+</header>
+<main id="contenu">
+ <section class="intro"><h1>Informer, défendre et faire progresser</h1><p>la place de l’encadrement chez Fnac Darty</p></section>
+ <div class="hero pattern"><span>Photo / carrousel (élus, équipe, magasin…)</span></div>
+ <section class="wrap services" id="droits" aria-label="Comment pouvons-nous vous aider ?">
+  <button class="service" type="button" data-dialog="J’ai besoin d’un conseil"><span class="icon-ring"><img src="assets/info-circle.svg" alt=""></span><strong>J’ai besoin<br>d’un conseil</strong><small>Avancer avec des réponses claires</small></button>
+  <button class="service" type="button" data-dialog="Je recherche une aide juridique"><span class="icon-ring"><img src="assets/scale.svg" alt=""></span><strong>Je recherche<br>une aide juridique</strong><small>Comprendre, anticiper, agir</small></button>
+  <button class="service" type="button" data-dialog="Je veux me former"><span class="icon-ring"><img src="assets/pencil.svg" alt=""></span><strong>Je veux<br>me former</strong><small>Développer vos compétences</small></button>
+  <button class="service" type="button" data-dialog="J’ai besoin de soutien"><span class="icon-ring"><img src="assets/heart.svg" alt=""></span><strong>J’ai besoin<br>de soutien</strong><small>Être accompagné, simplement</small></button>
+ </section>
+ <section class="wrap news" id="actualites" aria-labelledby="titre-actualites">
+  <div class="news-head"><h2 id="titre-actualites">Dernières actualités</h2><button class="plain" id="all" type="button">Voir tout le fil d’info</button></div>
+  <div class="news-grid" id="news-grid"></div><p class="sr" id="news-status" aria-live="polite"></p>
+  <div class="dots" aria-label="Pages d’actualités"></div>
+  <div class="filters" aria-label="Filtrer les actualités"></div>
+ </section>
+ <section class="movement" id="syndicat">
+  <div class="wrap move-content">
+   <div class="values" aria-hidden="true"><span>🤝</span><span>🙏</span><span>✊</span></div>
+   <h2>Un syndicat <em>humain, constructif et engagé</em> au service des salariés</h2>
+   <a class="pill" href="#terrain">En savoir plus</a>
+  </div>
+ </section>
+ <section class="wrap field" id="terrain"><div class="banner pattern"><h2>Notre force, c’est le terrain</h2><p>Des femmes et des hommes engagés, qui comprennent vos réalités parce qu’ils les vivent aussi.</p><button class="pill white" type="button" data-dialog="J’adhère">J’adhère</button></div></section>
+</main>
+<footer id="contact">
+ <div class="wrap foot">
+  <div><h2>CFE-CGC Fnac Darty</h2><p>Section syndicale de l’encadrement, affiliée à la FNECS CFE-CGC.</p></div>
+  <div><h2>Liens</h2><a href="#actualites">Actualités</a><a href="#droits">Vos droits</a><button type="button" data-dialog="J’adhère">Adhérer</button><a href="#contact">Contact</a></div>
+  <div><h2>Contact</h2><p>contact@exemple.fr <span class="demo-label">(adresse fictive)</span></p><button type="button" data-dialog="Mentions légales">Mentions légales</button><button type="button" data-dialog="Confidentialité">Confidentialité</button></div>
+  <p class="copyright">© 2026 CFE-CGC Fnac · Maquette de test. Textes et dates d’illustration.</p>
+ </div>
+</footer>
+<button class="test-badge" type="button" data-dialog="Infos du test">Maquette</button>
+<dialog id="detail" aria-labelledby="dialog-title">
+ <form method="dialog" class="dialog-close"><button type="submit" class="round" aria-label="Fermer"><img src="assets/x.svg" alt=""></button></form>
+ <p class="eyebrow">Maquette de test</p><h2 id="dialog-title"></h2><p id="dialog-text"></p>
+ <form method="dialog"><button class="pill" type="submit">Revenir au site</button></form>
+</dialog>
+</body>
+</html>
